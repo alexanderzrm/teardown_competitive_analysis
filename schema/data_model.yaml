@@ -1,0 +1,151 @@
+# PLM-Ready Data Model for Competitive Analysis
+# This schema defines the normalized data structures for teardown and market analysis
+
+entities:
+  Device:
+    description: "A consumer electronics device (phone, laptop, etc.)"
+    fields:
+      id: 
+        type: string
+        required: true
+        description: "Unique device identifier (e.g., 'iphone-15-pro')"
+      name:
+        type: string
+        required: true
+        description: "Device marketing name"
+      brand:
+        type: string
+        required: true
+      category:
+        type: string
+        required: true
+        description: "Product category (Smartphone, Tablet, Laptop, etc.)"
+      release_year:
+        type: integer
+        required: true
+      price_usd:
+        type: float
+        description: "Launch price (MSRP) in USD"
+      specifications:
+        type: object
+        description: "Device specs (RAM, storage, processor, screen size, etc.)"
+
+  TeardownProcedure:
+    description: "A documented teardown sequence for a device"
+    fields:
+      id:
+        type: string
+        required: true
+        description: "Unique teardown ID (source ID from MyFixit or iFixit)"
+      device_id:
+        type: string
+        required: true
+        description: "Reference to Device entity"
+      source:
+        type: string
+        required: true
+        enum: ["MyFixit", "iFixit"]
+      title:
+        type: string
+        description: "Teardown guide title"
+      url:
+        type: string
+        description: "Source URL (for attribution)"
+      total_steps:
+        type: integer
+        description: "Total number of steps in procedure"
+      metadata:
+        type: object
+        description: "Source-specific metadata"
+
+  TeardownStep:
+    description: "A single step in a teardown procedure"
+    fields:
+      step_num:
+        type: integer
+      teardown_id:
+        type: string
+      description:
+        type: string
+      tools:
+        type: array
+        items: string
+        description: "Tools required for this step"
+      parts:
+        type: array
+        items: string
+        description: "Parts removed or affected in this step"
+      verbs:
+        type: array
+        items: string
+        description: "Actions taken (remove, disconnect, unscrew, etc.)"
+
+  MetricsSnapshot:
+    description: "Aggregated teardown metrics for a device"
+    fields:
+      device_id:
+        type: string
+      teardown_complexity_index:
+        type: float
+        description: "Normalized 0-100 complexity score"
+      avg_steps:
+        type: float
+      unique_tools:
+        type: integer
+      unique_parts:
+        type: integer
+      common_verbs:
+        type: array
+        items: object
+
+  ComparisonSet:
+    description: "Competitive comparison across devices"
+    fields:
+      id:
+        type: string
+      category:
+        type: string
+      devices:
+        type: array
+        items: string
+        description: "List of device IDs being compared"
+      metrics:
+        type: object
+        description: "Aggregated comparison metrics"
+
+  ExportPack:
+    description: "Generated benchmark report package"
+    fields:
+      id:
+        type: string
+      created_at:
+        type: string
+        format: "ISO 8601"
+      devices_included:
+        type: array
+        items: string
+      pptx_path:
+        type: string
+      xlsx_path:
+        type: string
+      summary_stats:
+        type: object
+
+# Computational Metrics
+metrics:
+  teardown_complexity_index:
+    formula: |
+      Normalized weighted score:
+      - steps (40%)
+      - unique tools (30%)
+      - unique parts (20%)
+      - avg tools per step (10%)
+      Normalized to 0-100 scale
+    interpretation: "Higher = more complex teardown"
+
+  repairability_proxy:
+    description: "Inverse of complexity; data-driven estimate"
+    
+  market_segmentation:
+    dimensions: ["price_range", "spec_tier", "release_year"]
+    clustering: "K-means on normalized price/specs"

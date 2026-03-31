@@ -1,0 +1,8 @@
+device_id,brand,model,category,release_year,price_usd,processor,ram_gb,storage_gb
+iphone-15-pro,Apple,iPhone 15 Pro,Smartphone,2023,999,A17 Pro,8,128
+samsung-s24,Samsung,Galaxy S24,Smartphone,2024,999,Snapdragon 8 Gen 3,12,256
+pixel-8-pro,Google,Pixel 8 Pro,Smartphone,2023,999,Tensor G3,12,128
+macbook-pro-14,Apple,MacBook Pro 14,Laptop,2023,1999,M3 Max,24,512
+dell-xps-15,Dell,XPS 15,Laptop,2023,1799,Intel Core i9-13900HX,32,512
+iphone-15,Apple,iPhone 15,Smartphone,2023,799,A16 Bionic,6,128
+OnePlus-12,OnePlus,OnePlus 12,Smartphone,2024,799,Snapdragon 8 Gen 3 Leading,12,256

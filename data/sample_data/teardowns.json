@@ -1,0 +1,265 @@
+[
+  {
+    "id": "ifixit-iphone-15-pro-1",
+    "device_id": "iphone-15-pro",
+    "source": "iFixit",
+    "title": "iPhone 15 Pro Teardown",
+    "url": "https://www.ifixit.com/Teardown/iPhone+15+Pro+Teardown/185046",
+    "steps": [
+      {
+        "step_num": 1,
+        "description": "Remove sim tray",
+        "tools": ["SIM ejector tool"],
+        "parts": ["SIM card tray"],
+        "verbs": ["remove"]
+      },
+      {
+        "step_num": 2,
+        "description": "Remove pentalobes and screen",
+        "tools": ["P2 pentalobe screwdriver", "suction cup"],
+        "parts": ["display", "adhesive strips"],
+        "verbs": ["unscrew", "lift", "remove"]
+      },
+      {
+        "step_num": 3,
+        "description": "Remove battery connector",
+        "tools": ["plastic spudger"],
+        "parts": ["battery connector cable"],
+        "verbs": ["disconnect"]
+      },
+      {
+        "step_num": 4,
+        "description": "Remove Taptic Engine",
+        "tools": ["T5 torx screwdriver"],
+        "parts": ["Taptic Engine", "mounting bracket"],
+        "verbs": ["unscrew", "remove"]
+      },
+      {
+        "step_num": 5,
+        "description": "Remove logic board",
+        "tools": ["T5 torx screwdriver", "plastic spudger"],
+        "parts": ["logic board", "EMI shield"],
+        "verbs": ["unscrew", "lift", "remove"]
+      },
+      {
+        "step_num": 6,
+        "description": "Remove camera modules",
+        "tools": ["plastic spudger"],
+        "parts": ["main camera", "ultra wide camera", "telephoto camera"],
+        "verbs": ["disconnect", "remove"]
+      }
+    ],
+    "metadata": {
+      "difficulty": "moderate"
+    }
+  },
+  {
+    "id": "ifixit-samsung-s24-1",
+    "device_id": "samsung-s24",
+    "source": "iFixit",
+    "title": "Samsung Galaxy S24 Teardown",
+    "url": "https://www.ifixit.com/Teardown/Samsung+Galaxy+S24+Teardown/186000",
+    "steps": [
+      {
+        "step_num": 1,
+        "description": "Heat and remove back glass",
+        "tools": ["heat gun", "plastic spudger"],
+        "parts": ["back glass", "adhesive"],
+        "verbs": ["heat", "remove"]
+      },
+      {
+        "step_num": 2,
+        "description": "Remove battery",
+        "tools": ["plastic spudger", "heat gun"],
+        "parts": ["battery", "adhesive tape"],
+        "verbs": ["heat", "peel", "remove"]
+      },
+      {
+        "step_num": 3,
+        "description": "Remove mid-frame screws",
+        "tools": ["PH0 Phillips screwdriver"],
+        "parts": ["mid-frame", "various ribbons"],
+        "verbs": ["unscrew", "disconnect"]
+      },
+      {
+        "step_num": 4,
+        "description": "Remove camera module",
+        "tools": ["plastic spudger"],
+        "parts": ["camera module", "optical image stabilizer"],
+        "verbs": ["unscrew", "disconnect", "remove"]
+      },
+      {
+        "step_num": 5,
+        "description": "Remove logic board",
+        "tools": ["P0 Phillips screwdriver"],
+        "parts": ["main board", "sub-board", "shielding"],
+        "verbs": ["unscrew", "lift", "remove"]
+      },
+      {
+        "step_num": 6,
+        "description": "Remove display",
+        "tools": ["heat gun", "suction cup", "plastic spudger"],
+        "parts": ["AMOLED display", "front glass"],
+        "verbs": ["heat", "remove"]
+      },
+      {
+        "step_num": 7,
+        "description": "Remove fingerprint sensor",
+        "tools": ["plastic spudger"],
+        "parts": ["fingerprint sensor"],
+        "verbs": ["disconnect", "remove"]
+      }
+    ],
+    "metadata": {
+      "difficulty": "high"
+    }
+  },
+  {
+    "id": "ifixit-pixel-8-pro-1",
+    "device_id": "pixel-8-pro",
+    "source": "iFixit",
+    "title": "Pixel 8 Pro Teardown",
+    "url": "https://www.ifixit.com/Teardown/Google+Pixel+8+Pro+Teardown/186500",
+    "steps": [
+      {
+        "step_num": 1,
+        "description": "Remove SIM card",
+        "tools": ["SIM ejector"],
+        "parts": ["SIM tray"],
+        "verbs": ["eject", "remove"]
+      },
+      {
+        "step_num": 2,
+        "description": "Heat and separate display",
+        "tools": ["heat gun", "suction cup"],
+        "parts": ["display", "adhesive"],
+        "verbs": ["heat", "remove"]
+      },
+      {
+        "step_num": 3,
+        "description": "Disconnect display cable",
+        "tools": ["plastic spudger"],
+        "parts": ["display connector"],
+        "verbs": ["disconnect"]
+      },
+      {
+        "step_num": 4,
+        "description": "Remove battery",
+        "tools": ["heat gun", "plastic spudger"],
+        "parts": ["battery", "adhesive tape"],
+        "verbs": ["heat", "peel", "remove"]
+      },
+      {
+        "step_num": 5,
+        "description": "Remove cameras",
+        "tools": ["plastic spudger"],
+        "parts": ["main camera", "ultra wide", "telephoto", "thermal sensor"],
+        "verbs": ["disconnect", "remove"]
+      }
+    ],
+    "metadata": {
+      "difficulty": "moderate-high"
+    }
+  },
+  {
+    "id": "ifixit-macbook-pro-14-1",
+    "device_id": "macbook-pro-14",
+    "source": "iFixit",
+    "title": "MacBook Pro 14 M3 Max Teardown",
+    "url": "https://www.ifixit.com/Teardown/MacBook+Pro+14-Inch+M3+Max+Teardown/183000",
+    "steps": [
+      {
+        "step_num": 1,
+        "description": "Remove bottom case",
+        "tools": ["pentalobe P5 screwdriver"],
+        "parts": ["bottom panel", "feet"],
+        "verbs": ["unscrew", "remove"]
+      },
+      {
+        "step_num": 2,
+        "description": "Disconnect battery",
+        "tools": ["plastic spudger"],
+        "parts": ["battery connector"],
+        "verbs": ["disconnect"]
+      },
+      {
+        "step_num": 3,
+        "description": "Remove fan assemblies",
+        "tools": ["T5 screwdriver"],
+        "parts": ["2x fan modules"],
+        "verbs": ["unscrew", "disconnect", "remove"]
+      },
+      {
+        "step_num": 4,
+        "description": "Remove logic board",
+        "tools": ["T5 screwdriver"],
+        "parts": ["main logic board"],
+        "verbs": ["unscrew", "lift", "remove"]
+      },
+      {
+        "step_num": 5,
+        "description": "Remove thermal paste",
+        "tools": ["plastic spudger", "isopropyl alcohol"],
+        "parts": ["thermal interface material"],
+        "verbs": ["scrape", "clean"]
+      },
+      {
+        "step_num": 6,
+        "description": "Remove RAM modules",
+        "tools": ["hands"],
+        "parts": ["SO-DIMM modules"],
+        "verbs": ["push", "remove"]
+      },
+      {
+        "step_num": 7,
+        "description": "Remove SSD",
+        "tools": ["T5 screwdriver"],
+        "parts": ["NVMe SSD"],
+        "verbs": ["unscrew", "remove"]
+      }
+    ],
+    "metadata": {
+      "difficulty": "moderate"
+    }
+  },
+  {
+    "id": "ifixit-iphone-15-1",
+    "device_id": "iphone-15",
+    "source": "iFixit",
+    "title": "iPhone 15 Teardown",
+    "url": "https://www.ifixit.com/Teardown/iPhone+15+Teardown/185034",
+    "steps": [
+      {
+        "step_num": 1,
+        "description": "Remove SIM tray and pentalobe screws",
+        "tools": ["SIM ejector", "P2 pentalobe"],
+        "parts": ["SIM tray", "screen adhesive"],
+        "verbs": ["eject", "unscrew"]
+      },
+      {
+        "step_num": 2,
+        "description": "Pry and remove display",
+        "tools": ["suction cup", "plastic spudger"],
+        "parts": ["display", "top sensors"],
+        "verbs": ["pry", "lift", "remove"]
+      },
+      {
+        "step_num": 3,
+        "description": "Disconnect battery",
+        "tools": ["plastic spudger"],
+        "parts": ["battery connector"],
+        "verbs": ["disconnect"]
+      },
+      {
+        "step_num": 4,
+        "description": "Remove Taptic Engine",
+        "tools": ["T5 torx"],
+        "parts": ["Taptic Engine"],
+        "verbs": ["unscrew", "remove"]
+      }
+    ],
+    "metadata": {
+      "difficulty": "easy-moderate"
+    }
+  }
+]

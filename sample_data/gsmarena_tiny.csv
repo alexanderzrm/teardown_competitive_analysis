@@ -1,0 +1,4 @@
+device_id,brand,model,category,year,price_usd,ram_gb,storage_gb
+iphone-15,Apple,iPhone 15,Smartphone,2023,799,6,128
+s24,Samsung,Galaxy S24,Smartphone,2024,999,8,256
+pixel-8,Google,Pixel 8,Smartphone,2023,699,8,128
